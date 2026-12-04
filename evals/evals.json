@@ -1,0 +1,22 @@
+{
+  "skill": "retention-short",
+  "test_cases": [
+    {
+      "name": "deck_to_short",
+      "input": "Turn this presentation deck into a retention short.",
+      "assertions": [
+        "Output uses RETENTION SHORT template",
+        "Spoken line ends with You should...",
+        "First sentence is the paradox"
+      ]
+    },
+    {
+      "name": "no_source",
+      "input": "Make a short video",
+      "assertions": [
+        "Asks for the source and stops",
+        "Does not invent a topic"
+      ]
+    }
+  ]
+}
